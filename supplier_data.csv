@@ -1,0 +1,14 @@
+Supplier,Status,Product,Service
+Supplier_A,Active,Laptop,Tech Support
+Supplier_A,Active,Keyboard,Maintenance
+Supplier_A,Inactive,Monitor,Warranty
+Supplier_B,Active,Printer,Ink Refill
+Supplier_B,Active,Scanner,Repair
+Supplier_C,Inactive,Monitor,Network Setup
+Supplier_C,Inactive,Laptop,Tech Support
+Supplier_D,Active,Server,Cloud Hosting
+Supplier_D,Active,Monitor,Battery Replacement
+Supplier_E,Inactive,Printer,Lamp Replacement
+Supplier_E,Inactive,Printer,Lamp Replacement
+mani,active,helper,light
+manju,active,dog,doctor
